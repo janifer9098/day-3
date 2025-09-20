@@ -1,0 +1,36 @@
+#container-box{
+    display: flex;
+    height:200px;
+    width:600px;
+    background-color: aqua;
+
+    flex-direction: row;
+    gap:2px;
+
+}
+.box{
+     height:200px;
+    width:150px;
+    border:2px solid black;
+    text-align: center;
+
+}
+.box:ntn-child(1),
+.box:ntn-child(3){
+
+    background-color: antiquewhite;
+}
+.box:ntn-child(2),
+.box:ntn-child(4){
+
+    background-color: rgb(118, 78, 25);
+}
+img{
+    height:150px;
+    width:150px;
+  
+}
+.box:hover{
+    background-color: rgb(173, 245, 64);
+
+}
